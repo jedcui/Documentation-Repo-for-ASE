@@ -1,0 +1,724 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: BOOSEApplication
+  name: BOOSEApplication
+  href: api/BOOSEApplication.html
+  commentId: N:BOOSEApplication
+  fullName: BOOSEApplication
+  nameWithType: BOOSEApplication
+- uid: BOOSEApplication.AppCanvas
+  name: AppCanvas
+  href: api/BOOSEApplication.AppCanvas.html
+  commentId: T:BOOSEApplication.AppCanvas
+  fullName: BOOSEApplication.AppCanvas
+  nameWithType: AppCanvas
+- uid: BOOSEApplication.AppCanvas.#ctor(System.Int32,System.Int32)
+  name: AppCanvas(int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas__ctor_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.AppCanvas(int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.New(Integer, Integer)
+  nameWithType: AppCanvas.AppCanvas(int, int)
+  nameWithType.vb: AppCanvas.New(Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.#ctor*
+  name: AppCanvas
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas__ctor_
+  commentId: Overload:BOOSEApplication.AppCanvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.AppCanvas.AppCanvas
+  fullName.vb: BOOSEApplication.AppCanvas.New
+  nameWithType: AppCanvas.AppCanvas
+  nameWithType.vb: AppCanvas.New
+- uid: BOOSEApplication.AppCanvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Circle_System_Int32_System_Boolean_
+  commentId: M:BOOSEApplication.AppCanvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: BOOSEApplication.AppCanvas.Circle(int, bool)
+  fullName.vb: BOOSEApplication.AppCanvas.Circle(Integer, Boolean)
+  nameWithType: AppCanvas.Circle(int, bool)
+  nameWithType.vb: AppCanvas.Circle(Integer, Boolean)
+- uid: BOOSEApplication.AppCanvas.Circle*
+  name: Circle
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Circle_
+  commentId: Overload:BOOSEApplication.AppCanvas.Circle
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Circle
+  nameWithType: AppCanvas.Circle
+- uid: BOOSEApplication.AppCanvas.Clear
+  name: Clear()
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Clear
+  commentId: M:BOOSEApplication.AppCanvas.Clear
+  fullName: BOOSEApplication.AppCanvas.Clear()
+  nameWithType: AppCanvas.Clear()
+- uid: BOOSEApplication.AppCanvas.Clear*
+  name: Clear
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Clear_
+  commentId: Overload:BOOSEApplication.AppCanvas.Clear
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Clear
+  nameWithType: AppCanvas.Clear
+- uid: BOOSEApplication.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.DrawTo(int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.DrawTo(Integer, Integer)
+  nameWithType: AppCanvas.DrawTo(int, int)
+  nameWithType.vb: AppCanvas.DrawTo(Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.DrawTo*
+  name: DrawTo
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_DrawTo_
+  commentId: Overload:BOOSEApplication.AppCanvas.DrawTo
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.DrawTo
+  nameWithType: AppCanvas.DrawTo
+- uid: BOOSEApplication.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.MoveTo(int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.MoveTo(Integer, Integer)
+  nameWithType: AppCanvas.MoveTo(int, int)
+  nameWithType.vb: AppCanvas.MoveTo(Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.MoveTo*
+  name: MoveTo
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_MoveTo_
+  commentId: Overload:BOOSEApplication.AppCanvas.MoveTo
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.MoveTo
+  nameWithType: AppCanvas.MoveTo
+- uid: BOOSEApplication.AppCanvas.PenColour
+  name: PenColour
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_PenColour
+  commentId: P:BOOSEApplication.AppCanvas.PenColour
+  fullName: BOOSEApplication.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEApplication.AppCanvas.PenColour*
+  name: PenColour
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_PenColour_
+  commentId: Overload:BOOSEApplication.AppCanvas.PenColour
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEApplication.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:BOOSEApplication.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: BOOSEApplication.AppCanvas.Rect(int, int, bool)
+  fullName.vb: BOOSEApplication.AppCanvas.Rect(Integer, Integer, Boolean)
+  nameWithType: AppCanvas.Rect(int, int, bool)
+  nameWithType.vb: AppCanvas.Rect(Integer, Integer, Boolean)
+- uid: BOOSEApplication.AppCanvas.Rect*
+  name: Rect
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Rect_
+  commentId: Overload:BOOSEApplication.AppCanvas.Rect
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Rect
+  nameWithType: AppCanvas.Rect
+- uid: BOOSEApplication.AppCanvas.Reset
+  name: Reset()
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Reset
+  commentId: M:BOOSEApplication.AppCanvas.Reset
+  fullName: BOOSEApplication.AppCanvas.Reset()
+  nameWithType: AppCanvas.Reset()
+- uid: BOOSEApplication.AppCanvas.Reset*
+  name: Reset
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Reset_
+  commentId: Overload:BOOSEApplication.AppCanvas.Reset
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Reset
+  nameWithType: AppCanvas.Reset
+- uid: BOOSEApplication.AppCanvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Set_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.Set(int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.Set(Integer, Integer)
+  nameWithType: AppCanvas.Set(int, int)
+  nameWithType.vb: AppCanvas.Set(Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.Set*
+  name: Set
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Set_
+  commentId: Overload:BOOSEApplication.AppCanvas.Set
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Set
+  nameWithType: AppCanvas.Set
+- uid: BOOSEApplication.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.SetColour(int, int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.SetColour(Integer, Integer, Integer)
+  nameWithType: AppCanvas.SetColour(int, int, int)
+  nameWithType.vb: AppCanvas.SetColour(Integer, Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.SetColour*
+  name: SetColour
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_SetColour_
+  commentId: Overload:BOOSEApplication.AppCanvas.SetColour
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.SetColour
+  nameWithType: AppCanvas.SetColour
+- uid: BOOSEApplication.AppCanvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Tri_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.AppCanvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: BOOSEApplication.AppCanvas.Tri(int, int)
+  fullName.vb: BOOSEApplication.AppCanvas.Tri(Integer, Integer)
+  nameWithType: AppCanvas.Tri(int, int)
+  nameWithType.vb: AppCanvas.Tri(Integer, Integer)
+- uid: BOOSEApplication.AppCanvas.Tri*
+  name: Tri
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Tri_
+  commentId: Overload:BOOSEApplication.AppCanvas.Tri
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Tri
+  nameWithType: AppCanvas.Tri
+- uid: BOOSEApplication.AppCanvas.WriteText(System.String)
+  name: WriteText(string)
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_WriteText_System_String_
+  commentId: M:BOOSEApplication.AppCanvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: BOOSEApplication.AppCanvas.WriteText(string)
+  fullName.vb: BOOSEApplication.AppCanvas.WriteText(String)
+  nameWithType: AppCanvas.WriteText(string)
+  nameWithType.vb: AppCanvas.WriteText(String)
+- uid: BOOSEApplication.AppCanvas.WriteText*
+  name: WriteText
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_WriteText_
+  commentId: Overload:BOOSEApplication.AppCanvas.WriteText
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.WriteText
+  nameWithType: AppCanvas.WriteText
+- uid: BOOSEApplication.AppCanvas.Xpos
+  name: Xpos
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Xpos
+  commentId: P:BOOSEApplication.AppCanvas.Xpos
+  fullName: BOOSEApplication.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEApplication.AppCanvas.Xpos*
+  name: Xpos
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Xpos_
+  commentId: Overload:BOOSEApplication.AppCanvas.Xpos
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEApplication.AppCanvas.Ypos
+  name: Ypos
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Ypos
+  commentId: P:BOOSEApplication.AppCanvas.Ypos
+  fullName: BOOSEApplication.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEApplication.AppCanvas.Ypos*
+  name: Ypos
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_Ypos_
+  commentId: Overload:BOOSEApplication.AppCanvas.Ypos
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEApplication.AppCanvas.getBitmap
+  name: getBitmap()
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_getBitmap
+  commentId: M:BOOSEApplication.AppCanvas.getBitmap
+  fullName: BOOSEApplication.AppCanvas.getBitmap()
+  nameWithType: AppCanvas.getBitmap()
+- uid: BOOSEApplication.AppCanvas.getBitmap*
+  name: getBitmap
+  href: api/BOOSEApplication.AppCanvas.html#BOOSEApplication_AppCanvas_getBitmap_
+  commentId: Overload:BOOSEApplication.AppCanvas.getBitmap
+  isSpec: "True"
+  fullName: BOOSEApplication.AppCanvas.getBitmap
+  nameWithType: AppCanvas.getBitmap
+- uid: BOOSEApplication.CommandCircle
+  name: CommandCircle
+  href: api/BOOSEApplication.CommandCircle.html
+  commentId: T:BOOSEApplication.CommandCircle
+  fullName: BOOSEApplication.CommandCircle
+  nameWithType: CommandCircle
+- uid: BOOSEApplication.CommandCircle.#ctor
+  name: CommandCircle()
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle__ctor
+  commentId: M:BOOSEApplication.CommandCircle.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandCircle.CommandCircle()
+  fullName.vb: BOOSEApplication.CommandCircle.New()
+  nameWithType: CommandCircle.CommandCircle()
+  nameWithType.vb: CommandCircle.New()
+- uid: BOOSEApplication.CommandCircle.#ctor(BOOSE.Canvas,System.Int32,System.Boolean)
+  name: CommandCircle(Canvas, int, bool)
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle__ctor_BOOSE_Canvas_System_Int32_System_Boolean_
+  commentId: M:BOOSEApplication.CommandCircle.#ctor(BOOSE.Canvas,System.Int32,System.Boolean)
+  name.vb: New(Canvas, Integer, Boolean)
+  fullName: BOOSEApplication.CommandCircle.CommandCircle(BOOSE.Canvas, int, bool)
+  fullName.vb: BOOSEApplication.CommandCircle.New(BOOSE.Canvas, Integer, Boolean)
+  nameWithType: CommandCircle.CommandCircle(Canvas, int, bool)
+  nameWithType.vb: CommandCircle.New(Canvas, Integer, Boolean)
+- uid: BOOSEApplication.CommandCircle.#ctor*
+  name: CommandCircle
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle__ctor_
+  commentId: Overload:BOOSEApplication.CommandCircle.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandCircle.CommandCircle
+  fullName.vb: BOOSEApplication.CommandCircle.New
+  nameWithType: CommandCircle.CommandCircle
+  nameWithType.vb: CommandCircle.New
+- uid: BOOSEApplication.CommandCircle.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle_CheckParameters_System_String___
+  commentId: M:BOOSEApplication.CommandCircle.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BOOSEApplication.CommandCircle.CheckParameters(string[])
+  fullName.vb: BOOSEApplication.CommandCircle.CheckParameters(String())
+  nameWithType: CommandCircle.CheckParameters(string[])
+  nameWithType.vb: CommandCircle.CheckParameters(String())
+- uid: BOOSEApplication.CommandCircle.CheckParameters*
+  name: CheckParameters
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle_CheckParameters_
+  commentId: Overload:BOOSEApplication.CommandCircle.CheckParameters
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandCircle.CheckParameters
+  nameWithType: CommandCircle.CheckParameters
+- uid: BOOSEApplication.CommandCircle.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle_Execute
+  commentId: M:BOOSEApplication.CommandCircle.Execute
+  fullName: BOOSEApplication.CommandCircle.Execute()
+  nameWithType: CommandCircle.Execute()
+- uid: BOOSEApplication.CommandCircle.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandCircle.html#BOOSEApplication_CommandCircle_Execute_
+  commentId: Overload:BOOSEApplication.CommandCircle.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandCircle.Execute
+  nameWithType: CommandCircle.Execute
+- uid: BOOSEApplication.CommandInteger
+  name: CommandInteger
+  href: api/BOOSEApplication.CommandInteger.html
+  commentId: T:BOOSEApplication.CommandInteger
+  fullName: BOOSEApplication.CommandInteger
+  nameWithType: CommandInteger
+- uid: BOOSEApplication.CommandInteger.#ctor
+  name: CommandInteger()
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger__ctor
+  commentId: M:BOOSEApplication.CommandInteger.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandInteger.CommandInteger()
+  fullName.vb: BOOSEApplication.CommandInteger.New()
+  nameWithType: CommandInteger.CommandInteger()
+  nameWithType.vb: CommandInteger.New()
+- uid: BOOSEApplication.CommandInteger.#ctor*
+  name: CommandInteger
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger__ctor_
+  commentId: Overload:BOOSEApplication.CommandInteger.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandInteger.CommandInteger
+  fullName.vb: BOOSEApplication.CommandInteger.New
+  nameWithType: CommandInteger.CommandInteger
+  nameWithType.vb: CommandInteger.New
+- uid: BOOSEApplication.CommandInteger.Compile
+  name: Compile()
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger_Compile
+  commentId: M:BOOSEApplication.CommandInteger.Compile
+  fullName: BOOSEApplication.CommandInteger.Compile()
+  nameWithType: CommandInteger.Compile()
+- uid: BOOSEApplication.CommandInteger.Compile*
+  name: Compile
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger_Compile_
+  commentId: Overload:BOOSEApplication.CommandInteger.Compile
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandInteger.Compile
+  nameWithType: CommandInteger.Compile
+- uid: BOOSEApplication.CommandInteger.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger_Execute
+  commentId: M:BOOSEApplication.CommandInteger.Execute
+  fullName: BOOSEApplication.CommandInteger.Execute()
+  nameWithType: CommandInteger.Execute()
+- uid: BOOSEApplication.CommandInteger.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandInteger.html#BOOSEApplication_CommandInteger_Execute_
+  commentId: Overload:BOOSEApplication.CommandInteger.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandInteger.Execute
+  nameWithType: CommandInteger.Execute
+- uid: BOOSEApplication.CommandMoveTo
+  name: CommandMoveTo
+  href: api/BOOSEApplication.CommandMoveTo.html
+  commentId: T:BOOSEApplication.CommandMoveTo
+  fullName: BOOSEApplication.CommandMoveTo
+  nameWithType: CommandMoveTo
+- uid: BOOSEApplication.CommandMoveTo.#ctor
+  name: CommandMoveTo()
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo__ctor
+  commentId: M:BOOSEApplication.CommandMoveTo.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandMoveTo.CommandMoveTo()
+  fullName.vb: BOOSEApplication.CommandMoveTo.New()
+  nameWithType: CommandMoveTo.CommandMoveTo()
+  nameWithType.vb: CommandMoveTo.New()
+- uid: BOOSEApplication.CommandMoveTo.#ctor(BOOSE.Canvas,System.Int32,System.Int32)
+  name: CommandMoveTo(Canvas, int, int)
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo__ctor_BOOSE_Canvas_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.CommandMoveTo.#ctor(BOOSE.Canvas,System.Int32,System.Int32)
+  name.vb: New(Canvas, Integer, Integer)
+  fullName: BOOSEApplication.CommandMoveTo.CommandMoveTo(BOOSE.Canvas, int, int)
+  fullName.vb: BOOSEApplication.CommandMoveTo.New(BOOSE.Canvas, Integer, Integer)
+  nameWithType: CommandMoveTo.CommandMoveTo(Canvas, int, int)
+  nameWithType.vb: CommandMoveTo.New(Canvas, Integer, Integer)
+- uid: BOOSEApplication.CommandMoveTo.#ctor*
+  name: CommandMoveTo
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo__ctor_
+  commentId: Overload:BOOSEApplication.CommandMoveTo.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandMoveTo.CommandMoveTo
+  fullName.vb: BOOSEApplication.CommandMoveTo.New
+  nameWithType: CommandMoveTo.CommandMoveTo
+  nameWithType.vb: CommandMoveTo.New
+- uid: BOOSEApplication.CommandMoveTo.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_CheckParameters_System_String___
+  commentId: M:BOOSEApplication.CommandMoveTo.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BOOSEApplication.CommandMoveTo.CheckParameters(string[])
+  fullName.vb: BOOSEApplication.CommandMoveTo.CheckParameters(String())
+  nameWithType: CommandMoveTo.CheckParameters(string[])
+  nameWithType.vb: CommandMoveTo.CheckParameters(String())
+- uid: BOOSEApplication.CommandMoveTo.CheckParameters*
+  name: CheckParameters
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_CheckParameters_
+  commentId: Overload:BOOSEApplication.CommandMoveTo.CheckParameters
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandMoveTo.CheckParameters
+  nameWithType: CommandMoveTo.CheckParameters
+- uid: BOOSEApplication.CommandMoveTo.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_Execute
+  commentId: M:BOOSEApplication.CommandMoveTo.Execute
+  fullName: BOOSEApplication.CommandMoveTo.Execute()
+  nameWithType: CommandMoveTo.Execute()
+- uid: BOOSEApplication.CommandMoveTo.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_Execute_
+  commentId: Overload:BOOSEApplication.CommandMoveTo.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandMoveTo.Execute
+  nameWithType: CommandMoveTo.Execute
+- uid: BOOSEApplication.CommandMoveTo.ToString
+  name: ToString()
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_ToString
+  commentId: M:BOOSEApplication.CommandMoveTo.ToString
+  fullName: BOOSEApplication.CommandMoveTo.ToString()
+  nameWithType: CommandMoveTo.ToString()
+- uid: BOOSEApplication.CommandMoveTo.ToString*
+  name: ToString
+  href: api/BOOSEApplication.CommandMoveTo.html#BOOSEApplication_CommandMoveTo_ToString_
+  commentId: Overload:BOOSEApplication.CommandMoveTo.ToString
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandMoveTo.ToString
+  nameWithType: CommandMoveTo.ToString
+- uid: BOOSEApplication.CommandRectangle
+  name: CommandRectangle
+  href: api/BOOSEApplication.CommandRectangle.html
+  commentId: T:BOOSEApplication.CommandRectangle
+  fullName: BOOSEApplication.CommandRectangle
+  nameWithType: CommandRectangle
+- uid: BOOSEApplication.CommandRectangle.#ctor
+  name: CommandRectangle()
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle__ctor
+  commentId: M:BOOSEApplication.CommandRectangle.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandRectangle.CommandRectangle()
+  fullName.vb: BOOSEApplication.CommandRectangle.New()
+  nameWithType: CommandRectangle.CommandRectangle()
+  nameWithType.vb: CommandRectangle.New()
+- uid: BOOSEApplication.CommandRectangle.#ctor(BOOSE.Canvas,System.Int32,System.Int32,System.Boolean)
+  name: CommandRectangle(Canvas, int, int, bool)
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle__ctor_BOOSE_Canvas_System_Int32_System_Int32_System_Boolean_
+  commentId: M:BOOSEApplication.CommandRectangle.#ctor(BOOSE.Canvas,System.Int32,System.Int32,System.Boolean)
+  name.vb: New(Canvas, Integer, Integer, Boolean)
+  fullName: BOOSEApplication.CommandRectangle.CommandRectangle(BOOSE.Canvas, int, int, bool)
+  fullName.vb: BOOSEApplication.CommandRectangle.New(BOOSE.Canvas, Integer, Integer, Boolean)
+  nameWithType: CommandRectangle.CommandRectangle(Canvas, int, int, bool)
+  nameWithType.vb: CommandRectangle.New(Canvas, Integer, Integer, Boolean)
+- uid: BOOSEApplication.CommandRectangle.#ctor*
+  name: CommandRectangle
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle__ctor_
+  commentId: Overload:BOOSEApplication.CommandRectangle.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandRectangle.CommandRectangle
+  fullName.vb: BOOSEApplication.CommandRectangle.New
+  nameWithType: CommandRectangle.CommandRectangle
+  nameWithType.vb: CommandRectangle.New
+- uid: BOOSEApplication.CommandRectangle.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle_CheckParameters_System_String___
+  commentId: M:BOOSEApplication.CommandRectangle.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BOOSEApplication.CommandRectangle.CheckParameters(string[])
+  fullName.vb: BOOSEApplication.CommandRectangle.CheckParameters(String())
+  nameWithType: CommandRectangle.CheckParameters(string[])
+  nameWithType.vb: CommandRectangle.CheckParameters(String())
+- uid: BOOSEApplication.CommandRectangle.CheckParameters*
+  name: CheckParameters
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle_CheckParameters_
+  commentId: Overload:BOOSEApplication.CommandRectangle.CheckParameters
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandRectangle.CheckParameters
+  nameWithType: CommandRectangle.CheckParameters
+- uid: BOOSEApplication.CommandRectangle.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle_Execute
+  commentId: M:BOOSEApplication.CommandRectangle.Execute
+  fullName: BOOSEApplication.CommandRectangle.Execute()
+  nameWithType: CommandRectangle.Execute()
+- uid: BOOSEApplication.CommandRectangle.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandRectangle.html#BOOSEApplication_CommandRectangle_Execute_
+  commentId: Overload:BOOSEApplication.CommandRectangle.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandRectangle.Execute
+  nameWithType: CommandRectangle.Execute
+- uid: BOOSEApplication.CommandReset
+  name: CommandReset
+  href: api/BOOSEApplication.CommandReset.html
+  commentId: T:BOOSEApplication.CommandReset
+  fullName: BOOSEApplication.CommandReset
+  nameWithType: CommandReset
+- uid: BOOSEApplication.CommandReset.#ctor
+  name: CommandReset()
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset__ctor
+  commentId: M:BOOSEApplication.CommandReset.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandReset.CommandReset()
+  fullName.vb: BOOSEApplication.CommandReset.New()
+  nameWithType: CommandReset.CommandReset()
+  nameWithType.vb: CommandReset.New()
+- uid: BOOSEApplication.CommandReset.#ctor(BOOSE.ICanvas)
+  name: CommandReset(ICanvas)
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset__ctor_BOOSE_ICanvas_
+  commentId: M:BOOSEApplication.CommandReset.#ctor(BOOSE.ICanvas)
+  name.vb: New(ICanvas)
+  fullName: BOOSEApplication.CommandReset.CommandReset(BOOSE.ICanvas)
+  fullName.vb: BOOSEApplication.CommandReset.New(BOOSE.ICanvas)
+  nameWithType: CommandReset.CommandReset(ICanvas)
+  nameWithType.vb: CommandReset.New(ICanvas)
+- uid: BOOSEApplication.CommandReset.#ctor*
+  name: CommandReset
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset__ctor_
+  commentId: Overload:BOOSEApplication.CommandReset.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandReset.CommandReset
+  fullName.vb: BOOSEApplication.CommandReset.New
+  nameWithType: CommandReset.CommandReset
+  nameWithType.vb: CommandReset.New
+- uid: BOOSEApplication.CommandReset.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_CheckParameters_System_String___
+  commentId: M:BOOSEApplication.CommandReset.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BOOSEApplication.CommandReset.CheckParameters(string[])
+  fullName.vb: BOOSEApplication.CommandReset.CheckParameters(String())
+  nameWithType: CommandReset.CheckParameters(string[])
+  nameWithType.vb: CommandReset.CheckParameters(String())
+- uid: BOOSEApplication.CommandReset.CheckParameters*
+  name: CheckParameters
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_CheckParameters_
+  commentId: Overload:BOOSEApplication.CommandReset.CheckParameters
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandReset.CheckParameters
+  nameWithType: CommandReset.CheckParameters
+- uid: BOOSEApplication.CommandReset.Compile
+  name: Compile()
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Compile
+  commentId: M:BOOSEApplication.CommandReset.Compile
+  fullName: BOOSEApplication.CommandReset.Compile()
+  nameWithType: CommandReset.Compile()
+- uid: BOOSEApplication.CommandReset.Compile*
+  name: Compile
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Compile_
+  commentId: Overload:BOOSEApplication.CommandReset.Compile
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandReset.Compile
+  nameWithType: CommandReset.Compile
+- uid: BOOSEApplication.CommandReset.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Execute
+  commentId: M:BOOSEApplication.CommandReset.Execute
+  fullName: BOOSEApplication.CommandReset.Execute()
+  nameWithType: CommandReset.Execute()
+- uid: BOOSEApplication.CommandReset.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Execute_
+  commentId: Overload:BOOSEApplication.CommandReset.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandReset.Execute
+  nameWithType: CommandReset.Execute
+- uid: BOOSEApplication.CommandReset.Set(BOOSE.StoredProgram,System.String)
+  name: Set(StoredProgram, string)
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Set_BOOSE_StoredProgram_System_String_
+  commentId: M:BOOSEApplication.CommandReset.Set(BOOSE.StoredProgram,System.String)
+  name.vb: Set(StoredProgram, String)
+  fullName: BOOSEApplication.CommandReset.Set(BOOSE.StoredProgram, string)
+  fullName.vb: BOOSEApplication.CommandReset.Set(BOOSE.StoredProgram, String)
+  nameWithType: CommandReset.Set(StoredProgram, string)
+  nameWithType.vb: CommandReset.Set(StoredProgram, String)
+- uid: BOOSEApplication.CommandReset.Set*
+  name: Set
+  href: api/BOOSEApplication.CommandReset.html#BOOSEApplication_CommandReset_Set_
+  commentId: Overload:BOOSEApplication.CommandReset.Set
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandReset.Set
+  nameWithType: CommandReset.Set
+- uid: BOOSEApplication.CommandTriangle
+  name: CommandTriangle
+  href: api/BOOSEApplication.CommandTriangle.html
+  commentId: T:BOOSEApplication.CommandTriangle
+  fullName: BOOSEApplication.CommandTriangle
+  nameWithType: CommandTriangle
+- uid: BOOSEApplication.CommandTriangle.#ctor
+  name: CommandTriangle()
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle__ctor
+  commentId: M:BOOSEApplication.CommandTriangle.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.CommandTriangle.CommandTriangle()
+  fullName.vb: BOOSEApplication.CommandTriangle.New()
+  nameWithType: CommandTriangle.CommandTriangle()
+  nameWithType.vb: CommandTriangle.New()
+- uid: BOOSEApplication.CommandTriangle.#ctor(BOOSE.Canvas,System.Int32,System.Int32)
+  name: CommandTriangle(Canvas, int, int)
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle__ctor_BOOSE_Canvas_System_Int32_System_Int32_
+  commentId: M:BOOSEApplication.CommandTriangle.#ctor(BOOSE.Canvas,System.Int32,System.Int32)
+  name.vb: New(Canvas, Integer, Integer)
+  fullName: BOOSEApplication.CommandTriangle.CommandTriangle(BOOSE.Canvas, int, int)
+  fullName.vb: BOOSEApplication.CommandTriangle.New(BOOSE.Canvas, Integer, Integer)
+  nameWithType: CommandTriangle.CommandTriangle(Canvas, int, int)
+  nameWithType.vb: CommandTriangle.New(Canvas, Integer, Integer)
+- uid: BOOSEApplication.CommandTriangle.#ctor*
+  name: CommandTriangle
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle__ctor_
+  commentId: Overload:BOOSEApplication.CommandTriangle.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.CommandTriangle.CommandTriangle
+  fullName.vb: BOOSEApplication.CommandTriangle.New
+  nameWithType: CommandTriangle.CommandTriangle
+  nameWithType.vb: CommandTriangle.New
+- uid: BOOSEApplication.CommandTriangle.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_CheckParameters_System_String___
+  commentId: M:BOOSEApplication.CommandTriangle.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BOOSEApplication.CommandTriangle.CheckParameters(string[])
+  fullName.vb: BOOSEApplication.CommandTriangle.CheckParameters(String())
+  nameWithType: CommandTriangle.CheckParameters(string[])
+  nameWithType.vb: CommandTriangle.CheckParameters(String())
+- uid: BOOSEApplication.CommandTriangle.CheckParameters*
+  name: CheckParameters
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_CheckParameters_
+  commentId: Overload:BOOSEApplication.CommandTriangle.CheckParameters
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandTriangle.CheckParameters
+  nameWithType: CommandTriangle.CheckParameters
+- uid: BOOSEApplication.CommandTriangle.Execute
+  name: Execute()
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_Execute
+  commentId: M:BOOSEApplication.CommandTriangle.Execute
+  fullName: BOOSEApplication.CommandTriangle.Execute()
+  nameWithType: CommandTriangle.Execute()
+- uid: BOOSEApplication.CommandTriangle.Execute*
+  name: Execute
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_Execute_
+  commentId: Overload:BOOSEApplication.CommandTriangle.Execute
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandTriangle.Execute
+  nameWithType: CommandTriangle.Execute
+- uid: BOOSEApplication.CommandTriangle.ToString
+  name: ToString()
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_ToString
+  commentId: M:BOOSEApplication.CommandTriangle.ToString
+  fullName: BOOSEApplication.CommandTriangle.ToString()
+  nameWithType: CommandTriangle.ToString()
+- uid: BOOSEApplication.CommandTriangle.ToString*
+  name: ToString
+  href: api/BOOSEApplication.CommandTriangle.html#BOOSEApplication_CommandTriangle_ToString_
+  commentId: Overload:BOOSEApplication.CommandTriangle.ToString
+  isSpec: "True"
+  fullName: BOOSEApplication.CommandTriangle.ToString
+  nameWithType: CommandTriangle.ToString
+- uid: BOOSEApplication.Form1
+  name: Form1
+  href: api/BOOSEApplication.Form1.html
+  commentId: T:BOOSEApplication.Form1
+  fullName: BOOSEApplication.Form1
+  nameWithType: Form1
+- uid: BOOSEApplication.Form1.#ctor
+  name: Form1()
+  href: api/BOOSEApplication.Form1.html#BOOSEApplication_Form1__ctor
+  commentId: M:BOOSEApplication.Form1.#ctor
+  name.vb: New()
+  fullName: BOOSEApplication.Form1.Form1()
+  fullName.vb: BOOSEApplication.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: BOOSEApplication.Form1.#ctor*
+  name: Form1
+  href: api/BOOSEApplication.Form1.html#BOOSEApplication_Form1__ctor_
+  commentId: Overload:BOOSEApplication.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEApplication.Form1.Form1
+  fullName.vb: BOOSEApplication.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: BOOSEApplication.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/BOOSEApplication.Form1.html#BOOSEApplication_Form1_Dispose_System_Boolean_
+  commentId: M:BOOSEApplication.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: BOOSEApplication.Form1.Dispose(bool)
+  fullName.vb: BOOSEApplication.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: BOOSEApplication.Form1.Dispose*
+  name: Dispose
+  href: api/BOOSEApplication.Form1.html#BOOSEApplication_Form1_Dispose_
+  commentId: Overload:BOOSEApplication.Form1.Dispose
+  isSpec: "True"
+  fullName: BOOSEApplication.Form1.Dispose
+  nameWithType: Form1.Dispose
+- uid: BOOSEApplication.commandFactory
+  name: commandFactory
+  href: api/BOOSEApplication.commandFactory.html
+  commentId: T:BOOSEApplication.commandFactory
+  fullName: BOOSEApplication.commandFactory
+  nameWithType: commandFactory
+- uid: BOOSEApplication.commandFactory.MakeCommand(System.String)
+  name: MakeCommand(string)
+  href: api/BOOSEApplication.commandFactory.html#BOOSEApplication_commandFactory_MakeCommand_System_String_
+  commentId: M:BOOSEApplication.commandFactory.MakeCommand(System.String)
+  name.vb: MakeCommand(String)
+  fullName: BOOSEApplication.commandFactory.MakeCommand(string)
+  fullName.vb: BOOSEApplication.commandFactory.MakeCommand(String)
+  nameWithType: commandFactory.MakeCommand(string)
+  nameWithType.vb: commandFactory.MakeCommand(String)
+- uid: BOOSEApplication.commandFactory.MakeCommand*
+  name: MakeCommand
+  href: api/BOOSEApplication.commandFactory.html#BOOSEApplication_commandFactory_MakeCommand_
+  commentId: Overload:BOOSEApplication.commandFactory.MakeCommand
+  isSpec: "True"
+  fullName: BOOSEApplication.commandFactory.MakeCommand
+  nameWithType: commandFactory.MakeCommand

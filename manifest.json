@@ -1,0 +1,238 @@
+{
+  "source_base_path": "C:/Users/jcuis/source/repos/ASE2025repos/ase-boose-assignment-jedcui",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "README.md",
+      "output": {
+        ".html": {
+          "relative_path": "README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.AppCanvas.yml\" sourcestartlinenumber=\"1\">Represents a drawable canvas for BOOSE applications.\nHandles drawing operations such as shapes, lines, and text.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandCircle",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandCircle.yml\" sourcestartlinenumber=\"1\">Represents a command to draw a circle on a canvas with a specified radius and optional fill.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandInteger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandInteger.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandInteger",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandInteger.yml\" sourcestartlinenumber=\"1\">Integer variable command for the stored program.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandMoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandMoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandMoveTo",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandMoveTo.yml\" sourcestartlinenumber=\"1\">Command to move the cursor to a specified (X, Y) position on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandRectangle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandRectangle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandRectangle",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandRectangle.yml\" sourcestartlinenumber=\"1\">Command to draw a rectangle on the canvas with specified width and height.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandReset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandReset.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandReset",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandReset.yml\" sourcestartlinenumber=\"1\">Command to reset the canvas to its initial state.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.CommandTriangle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.CommandTriangle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.CommandTriangle",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.CommandTriangle.yml\" sourcestartlinenumber=\"1\">Command to draw a triangle on the canvas with specified width and height.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.Form1.yml\" sourcestartlinenumber=\"1\">Creates the main form for the BOOSE application, allowing users to input commands and visualize the results on a canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.commandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.commandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication.commandFactory",
+      "Summary": "<p sourcefile=\"api/BOOSEApplication.commandFactory.yml\" sourcestartlinenumber=\"1\">Creates command objects based on the specified command type.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEApplication.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEApplication.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApplication",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
